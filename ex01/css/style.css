@@ -58,3 +58,25 @@
         border: 0;
         border-top: 1px solid var(--mau-xanh);
     }
+
+    @media (max-width: 600px) {
+        body {
+            min-height: 100vh;
+            padding: 12px;
+            align-items: flex-start;
+        }
+
+        .khung-tho {
+            width: 100%;
+            padding: 16px;
+        }
+
+        .khung-tho h1 {
+            font-size: 23px;
+        }
+
+        .kho {
+            font-size: 15px;
+            line-height: 1.6;
+        }
+    }
