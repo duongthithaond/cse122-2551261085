@@ -1,3 +1,9 @@
+:root {
+    --sky-blue: #7ec8e3;
+    --ocean-blue: #0a5c8a;
+    --deep-blue: #0b3d5c;
+    --white: #ffffff;
+}
     body {
         padding: 24px 16px;
         margin: 0;
