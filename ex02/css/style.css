@@ -1,4 +1,9 @@
 
+    :root {
+        --gold-light: #C9A227;
+        --gold-dark: #A8861B;
+    }
+
     body {
         margin: 0;
         padding: 30px 16px;
@@ -11,7 +16,7 @@
         box-sizing: border-box;
         margin: 0 auto;
         padding: 28px 36px;
-        background: linear-gradient(160deg, #C9A227, #A8861B);
+        background: linear-gradient(160deg, var(--gold-light), var(--gold-dark));
         color: #FFFFFF;
         box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
         display: flow-root;
