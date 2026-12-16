@@ -62,6 +62,16 @@
     }
 
 @media (max-width: 599px) {
+    body {
+        padding: 16px 12px;
+        overflow-x: hidden;
+    }
+
+    .bai-viet {
+        padding: 20px 16px;
+        overflow-wrap: anywhere;
+    }
+
     .bai-viet h1 {
         font-size: 1.6rem;
     }
@@ -71,6 +81,8 @@
         display: block;
         width: 100%;
         max-width: 100%;
+        height: auto;
+        box-sizing: border-box;
         margin: 0 auto 16px;
     }
 }
