@@ -1,78 +1,146 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="vi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <title>CSE.TLU Travel</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
+<body class="bg-1" id="trang-chu">
+    <nav class="navbar lg:navbar-expand bg-primary" data-bs-theme="dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#trang-chu">
+                CSE.TLU Travel
+            </a>
 
-<body>
-    <header>
-        <nav class="navbar md:navbar-expand bg-primary">
-            <div class="container-fluid">
-                <a class="navbar-brand" href="#">CSE.TLU Travel</a>
-                <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer"
-                    data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
-                </button>
-                <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
-                    <div class="drawer-header">
-                        <h5 class="drawer-title" id="navbarDrawerLabel">Menu</h5>
-                        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
-                    </div>
-                    <div class="drawer-body mb-2 md:mb-0">
-                        <ul class="nav navbar-nav ms-auto">
-                            <li class="nav-item">
-                                <a class="nav-link active" aria-current="page" href="#">Trang chủ</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link diemden" aria-diemden="true">Điểm đến</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link tour" aria-tour="true">Tour</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link disabled" aria-disabled="true">Liên hệ</a>
-                            </li>
-                        </ul>
+            <button
+                class="btn-icon navbar-toggler"
+                type="button"
+                data-bs-toggle="drawer"
+                data-bs-target="#menu"
+                aria-controls="menu"
+                aria-label="Mở menu"
+            >
+                <span class="navbar-toggler-icon" aria-hidden="true"></span>
+            </button>
 
-                    </div>
-                </dialog>
+            <dialog class="drawer drawer-end" id="menu" aria-labelledby="menu-title">
+                <div class="drawer-header">
+                    <h2 class="drawer-title" id="menu-title">Menu</h2>
+
+                    <button
+                        class="btn-close"
+                        type="button"
+                        data-bs-dismiss="drawer"
+                        aria-label="Đóng menu"
+                    ></button>
+                </div>
+
+                <div class="drawer-body">
+                    <ul class="nav navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#trang-chu">
+                                Trang chủ
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#diem-den">
+                                Điểm đến
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#lien-he">
+                                Liên hệ
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </dialog>
+        </div>
+    </nav>
+
+    <main class="container py-7">
+        <section class="p-7 mb-7 bg-white rounded-5 shadow-sm" aria-labelledby="hero-title">
+            <h1 class="fs-3xl fw-bold" id="hero-title">Khám phá Việt Nam</h1>
+            <p class="fg-3 mb-0">Giao diện sử dụng Bootstrap Navbar và Grid 12 cột</p>
+        </section>
+
+        <section id="diem-den" aria-label="Các điểm đến du lịch">
+            <div class="row g-7">
+                <div class="md:col-4">
+                    <article class="card h-100 shadow-sm">
+                        <img
+                            class="card-img-top"
+                            src="images/1-vinh-ha-long.jpg"
+                            alt="Phong cảnh Vịnh Hạ Long"
+                        >
+
+                        <div class="card-body">
+                            <h2 class="h5 card-title">Vịnh Hạ Long</h2>
+                            <p class="card-text fg-3">
+                                Kỳ quan thiên nhiên thế giới với hàng nghìn đảo đá vôi.
+                            </p>
+
+                            <a class="btn btn-outline theme-primary btn-sm align-self-start" href="#vinh-ha-long" id="vinh-ha-long">
+                                Xem thêm
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="md:col-4">
+                    <article class="card h-100 shadow-sm">
+                        <img
+                            class="card-img-top"
+                            src="images/3-thac-ban-gioc.jpg"
+                            alt="Phong cảnh Thác Bản Giốc"
+                        >
+
+                        <div class="card-body">
+                            <h2 class="h5 card-title">Thác Bản Giốc</h2>
+                            <p class="card-text fg-3">
+                                Thác nước hùng vĩ bậc nhất vùng biên giới phía Bắc.
+                            </p>
+
+                            <a class="btn btn-outline theme-primary btn-sm align-self-start" href="#thac-ban-gioc" id="thac-ban-gioc">
+                                Xem thêm
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="md:col-4">
+                    <article class="card h-100 shadow-sm">
+                        <img
+                            class="card-img-top"
+                            src="images/4-fansipan.jpg"
+                            alt="Phong cảnh đỉnh Fansipan"
+                        >
+
+                        <div class="card-body">
+                            <h2 class="h5 card-title">Đỉnh Fansipan</h2>
+                            <p class="card-text fg-3">
+                                Nóc nhà Đông Dương giữa biển mây Tây Bắc.
+                            </p>
+
+                            <a class="btn btn-outline theme-primary btn-sm align-self-start" href="#fansipan" id="fansipan">
+                                Xem thêm
+                            </a>
+                        </div>
+                    </article>
+                </div>
             </div>
-        </nav>
-    </header>
-    <main>
-        <div id="carouselMultiple" class="carousel slide" data-bs-ends="stop" style="--bs-carousel-items: 3; --bs-carousel-items-gap: 1rem;">
-  <div class="d-flex justify-content-between align-items-center">
-    <h5 class="mb-0">Three at a time</h5>
-    <div>
-      <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselMultiple" data-bs-slide="prev" style="--bs-carousel-control-icon-width: 1rem;">
-        <span class="carousel-icon-prev" aria-hidden="true"></span>
-        <span class="visually-hidden">Previous</span>
-      </button>
-      <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselMultiple" data-bs-slide="next" style="--bs-carousel-control-icon-width: 1rem;">
-        <span class="carousel-icon-next" aria-hidden="true"></span>
-        <span class="visually-hidden">Next</span>
-      </button>
-    </div>
-  </div>
-  <div class="carousel-inner">
-    <div class="carousel-item active"><img src="..." class="d-block w-100 rounded-5" alt="..."></div>
-    <div class="carousel-item"><img src="..." class="d-block w-100 rounded-5" alt="..."></div>
-    <div class="carousel-item"><img src="..." class="d-block w-100 rounded-5" alt="..."></div>
-    <div class="carousel-item"><img src="..." class="d-block w-100 rounded-5" alt="..."></div>
-    <div class="carousel-item"><img src="..." class="d-block w-100 rounded-5" alt="..."></div>
-    <div class="carousel-item"><img src="..." class="d-block w-100 rounded-5" alt="..."></div>
-    <div class="carousel-item"><img src="..." class="d-block w-100 rounded-5" alt="..."></div>
-  </div>
-</div>
+        </section>
     </main>
-    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
-        crossorigin="anonymous"></script>
-</body>
 
+    <footer class="bg-black fg-white text-center py-5 mt-7" id="lien-he">
+        © 2026 CSE.TLU - Bootstrap 6
+    </footer>
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
 </html>
