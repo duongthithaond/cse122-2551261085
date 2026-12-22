@@ -1,0 +1,112 @@
+:root {
+    --nen: #FFFFFF;
+    --chu: #0F172A;
+    --the: #F1F5F9;
+    --vien: #E2E8F0;
+    --nhan: #2563EB;
+}
+
+body.toi {
+    --nen: #0F172A;
+    --chu: #E2E8F0;
+    --the: #1E293B;
+    --vien: #334155;
+    --nhan: #60A5FA;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 32px 20px;
+    background-color: var(--nen);
+    color: var(--chu);
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.khung-trang {
+    width: 860px;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.thanh-dau {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.cong-gat {
+    position: relative;
+    flex-shrink: 0;
+    width: 64px;
+    height: 32px;
+    padding: 0;
+    border: 0;
+    border-radius: 999px;
+    background-color: var(--vien);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.cham-tron {
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: #FFFFFF;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+body.toi .cong-gat {
+    background-color: var(--nhan);
+}
+
+body.toi .cham-tron {
+    transform: translateX(32px);
+}
+
+.cong-gat:focus-visible {
+    outline: 3px solid var(--nhan);
+    outline-offset: 4px;
+}
+
+.the {
+    margin-bottom: 14px;
+    padding: 18px;
+    border: 1px solid var(--vien);
+    border-radius: 8px;
+    background-color: var(--the);
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.the h2 {
+    margin: 0 0 8px;
+    color: var(--nhan);
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+.the p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.trang-thai {
+    margin: 16px 0 0;
+    font-size: 13px;
+}
