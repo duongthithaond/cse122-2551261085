@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danh lam thắng cảnh</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-1">
+    <main class="container py-7">
+        <h1 class="h2 text-center fg-danger mb-7">
+            Danh lam thắng cảnh
+        </h1>
+
+        <div class="row g-7">
+            <div class="sm:col-6 lg:col-4">
+                <article class="card h-100 shadow-sm">
+                    <img
+                        class="card-img-top"
+                        src="images/2-son-doong.jpg"
+                        alt="Phong cảnh Hang Sơn Đoòng"
+                    >
+
+                    <div class="card-body">
+                        <h2 class="h5 card-title">Hang Sơn Đoòng</h2>
+                        <p class="card-text fg-3">
+                            Hang động tự nhiên lớn nhất thế giới tại Quảng Bình.
+                        </p>
+
+                        <button
+                            class="btn-solid theme-danger mt-auto w-100"
+                            type="button"
+                            data-bs-toggle="dialog"
+                            data-bs-target="#md"
+                            data-title="Hang Sơn Đoòng"
+                            data-info="Khám phá Hang Sơn Đoòng tại Quảng Bình. Lịch trình và giá vé phụ thuộc chương trình tham quan; vui lòng liên hệ đơn vị tổ chức để được tư vấn."
+                        >
+                            Chi tiết
+                        </button>
+                    </div>
+                </article>
+            </div>
+
+            <div class="sm:col-6 lg:col-4">
+                <article class="card h-100 shadow-sm">
+                    <img
+                        class="card-img-top"
+                        src="images/5-mekong.jpg"
+                        alt="Phong cảnh Đồng bằng sông Cửu Long"
+                    >
+
+                    <div class="card-body">
+                        <h2 class="h5 card-title">Đồng bằng sông Cửu Long</h2>
+                        <p class="card-text fg-3">
+                            Chợ nổi, miệt vườn trái cây và văn hóa sông nước miền Tây.
+                        </p>
+
+                        <button
+                            class="btn-solid theme-danger mt-auto w-100"
+                            type="button"
+                            data-bs-toggle="dialog"
+                            data-bs-target="#md"
+                            data-title="Đồng bằng sông Cửu Long"
+                            data-info="Trải nghiệm chợ nổi, tham quan miệt vườn và tìm hiểu văn hóa sông nước miền Tây. Lịch trình và giá vé được tư vấn theo chương trình lựa chọn."
+                        >
+                            Chi tiết
+                        </button>
+                    </div>
+                </article>
+            </div>
+
+            <div class="sm:col-6 lg:col-4">
+                <article class="card h-100 shadow-sm">
+                    <img
+                        class="card-img-top"
+                        src="images/6-phong-nha.jpg"
+                        alt="Phong cảnh Động Phong Nha"
+                    >
+
+                    <div class="card-body">
+                        <h2 class="h5 card-title">Động Phong Nha</h2>
+                        <p class="card-text fg-3">
+                            Hệ thống thạch nhũ kỳ ảo bên dòng sông Son xanh biếc.
+                        </p>
+
+                        <button
+                            class="btn-solid theme-danger mt-auto w-100"
+                            type="button"
+                            data-bs-toggle="dialog"
+                            data-bs-target="#md"
+                            data-title="Động Phong Nha"
+                            data-info="Tham quan Động Phong Nha và ngắm nhìn hệ thống thạch nhũ. Lịch trình, phương tiện và giá vé được tư vấn theo chương trình lựa chọn."
+                        >
+                            Chi tiết
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+
+        <div class="accordion theme-primary mt-7 shadow-sm">
+            <details class="accordion-item" name="ac" open>
+                <summary class="accordion-header">
+                    Kinh nghiệm du lịch
+
+                    <svg
+                        class="accordion-icon"
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 16 16"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                    >
+                        <path d="m2 5 6 6 6-6"></path>
+                    </svg>
+                </summary>
+
+                <div class="accordion-body">
+                    Nên đặt vé trước 2 tuần và chuẩn bị trang phục phù hợp theo mùa.
+                </div>
+            </details>
+
+            <details class="accordion-item" name="ac">
+                <summary class="accordion-header">
+                    Chi phí dự kiến
+
+                    <svg
+                        class="accordion-icon"
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 16 16"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                    >
+                        <path d="m2 5 6 6 6-6"></path>
+                    </svg>
+                </summary>
+
+                <div class="accordion-body">
+                    Chi phí trung bình từ 2.500.000đ đến 5.500.000đ/người.
+                </div>
+            </details>
+        </div>
+    </main>
+
+    <dialog class="dialog" id="md" aria-labelledby="dTitle">
+        <div class="dialog-header">
+            <h2 class="h5 dialog-title" id="dTitle">Thông tin địa danh</h2>
+
+            <button
+                class="btn-close"
+                type="button"
+                data-bs-dismiss="dialog"
+                aria-label="Đóng"
+            ></button>
+        </div>
+
+        <div class="dialog-body" id="dBody"></div>
+
+        <div class="dialog-footer">
+            <button
+                class="btn-solid theme-secondary"
+                type="button"
+                data-bs-dismiss="dialog"
+            >
+                Đóng
+            </button>
+        </div>
+    </dialog>
+
+    <script type="module">
+        import "https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js";
+
+        const hopThoai = document.getElementById("md");
+        const tieuDe = document.getElementById("dTitle");
+        const noiDung = document.getElementById("dBody");
+
+        hopThoai.addEventListener("show.bs.dialog", function (event) {
+            const nut = event.relatedTarget;
+
+            if (!nut) {
+                return;
+            }
+
+            tieuDe.textContent = nut.dataset.title;
+            noiDung.textContent = nut.dataset.info;
+        });
+    </script>
+</body>
+</html>
