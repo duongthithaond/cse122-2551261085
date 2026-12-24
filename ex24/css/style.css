@@ -1,0 +1,139 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 20px;
+    background-color: #F8FAFC;
+    color: #1F2937;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.bang-gia {
+    width: 1000px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 32px;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #EEF2FF, #F8FAFC);
+}
+
+.tieu-de {
+    margin-bottom: 36px;
+    text-align: center;
+}
+
+.tieu-de h1 {
+    margin: 0 0 8px;
+    font-size: 28px;
+}
+
+.tieu-de p {
+    margin: 0;
+    color: #64748B;
+    font-size: 14px;
+}
+
+.danh-sach-goi {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.plan {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 24px 20px;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    text-align: center;
+}
+
+.plan:not(.hot) {
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+}
+
+.plan.hot {
+    border-color: #4F46E5;
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px rgba(79, 70, 229, 0.22);
+}
+
+.nhan-goi {
+    align-self: center;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background-color: #EEF2FF;
+    color: #4F46E5;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.plan h2 {
+    margin: 10px 0 0;
+    font-size: 22px;
+}
+
+.gia {
+    margin: 10px 0 18px;
+}
+
+.gia strong {
+    font-size: 40px;
+    line-height: 1;
+}
+
+.gia span {
+    color: #64748B;
+    font-size: 14px;
+}
+
+.tinh-nang {
+    flex: 1;
+    margin: 0 0 24px;
+    padding: 0;
+    list-style: none;
+    color: #64748B;
+    font-size: 14px;
+}
+
+.tinh-nang li {
+    margin-bottom: 8px;
+}
+
+.nut {
+    width: 100%;
+    padding: 12px;
+    border: 0;
+    border-radius: 6px;
+    background-color: #F1F5F9;
+    color: #1F2937;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.hot .nut {
+    background-color: #4F46E5;
+    color: #FFFFFF;
+}
+
+@media (max-width: 768px) {
+    .bang-gia {
+        padding: 24px 16px;
+    }
+
+    .danh-sach-goi {
+        grid-template-columns: 1fr;
+    }
+
+    .plan.hot {
+        transform: none;
+    }
+}
