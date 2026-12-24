@@ -1,0 +1,83 @@
+.club-card {
+    width: 100%;
+    max-width: 720px;
+}
+
+.club-card .card-header {
+    color: #FFFFFF;
+    font-size: 18px;
+}
+
+.nhom-ky-nang {
+    min-width: 0;
+    margin-inline: 0;
+    margin-bottom: 0;
+    padding: 0;
+    border: 0;
+}
+
+.nhom-ky-nang legend {
+    float: none;
+    width: auto;
+    margin-bottom: 8px;
+    padding: 0;
+    font-size: inherit;
+}
+
+.cac-ky-nang {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 24px;
+}
+
+.lua-chon {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin: 0;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.lua-chon input[type="radio"],
+.dong-cam-ket input[type="checkbox"] {
+    appearance: auto;
+    position: static;
+    flex: 0 0 auto;
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    accent-color: #0D6EFD;
+}
+
+.lua-chon span {
+    line-height: 1.5;
+}
+
+.dong-cam-ket {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin: 0;
+    cursor: pointer;
+}
+
+.dong-cam-ket input[type="checkbox"] {
+    margin-top: 4px;
+}
+
+.dong-cam-ket span {
+    min-width: 0;
+}
+
+.nhom-nut {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+#ketQua {
+    overflow-wrap: anywhere;
+}
