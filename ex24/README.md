@@ -2,20 +2,20 @@
 
 ## Introduction
 
-A course pricing page comparing Starter, Pro, and Team plans, with each plan showing its price and included features.
+This exercise presents three course pricing plans: Starter, Pro, and Team. Each plan displays its tier, price, and included features, with the Pro option visually highlighted. The page structure is in HTML and the plan cards are styled through a separate CSS file.
 
 ## Project Structure
 
 ```text
 ex24/
-├── index.html
+├── index.html          # Pricing plan content and card structure
 └── css/
-    └── style.css
+    └── style.css       # Plan card layout and visual styles
 ```
 
 ## How to Run
 
-Open `index.html` in a browser, or open the exercise folder in VS Code and run it with Live Server.
+Open `index.html` in a modern web browser. Keep the `css` folder beside it so the linked stylesheet loads correctly. You can also open `ex24` in VS Code and use Live Server.
 
 ## Author
 
