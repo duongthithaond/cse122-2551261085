@@ -2,22 +2,22 @@
 
 ## Introduction
 
-A Vietnamese destination article about Mũi Né, describing its beach and sand dunes. The layout includes a local image and formatted article text.
+This exercise is a Vietnamese destination article about Mũi Né and Phan Thiết. It introduces the area's beaches, sand dunes, and climate, with selected place names emphasized in the text. A local photograph sits beside the article content, and a separate stylesheet controls the layout.
 
 ## Project Structure
 
 ```text
 ex19/
-├── index.html
+├── index.html          # Destination article and page structure
 ├── css/
-│   └── style.css
+│   └── style.css       # Article layout and visual styles
 └── images/
-    └── muine.jpg
+    └── muine.jpg       # Mũi Né photograph
 ```
 
 ## How to Run
 
-Open `index.html` in a browser, or open the exercise folder in VS Code and run it with Live Server.
+Open `index.html` in a modern web browser. Keep the `css` and `images` folders beside it so the linked stylesheet and photograph resolve correctly. You can also open `ex19` in VS Code and use Live Server.
 
 ## Author
 
