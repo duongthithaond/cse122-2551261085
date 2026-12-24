@@ -2,25 +2,25 @@
 
 ## Introduction
 
-A web programming course page with navigation links, HTML and JavaScript topic sections, and a sidebar containing banner and advertisement images.
+This exercise builds a course-style page for web programming topics. A header introduces the page, the navigation links to sections within the document, and the main area groups introductory HTML, JavaScript, and CSS content. A sidebar displays the supplied logo/banner and advertisement images. The layout is styled with a separate CSS file.
 
 ## Project Structure
 
 ```text
 ex21/
-├── index.html
+├── index.html          # Page sections, navigation, and image elements
 ├── css/
-│   └── style.css
+│   └── style.css       # Page layout and visual styles
 └── images/
-    ├── LogoTT.gif
-    ├── Nen_banner.jpg
-    ├── Qcao01.gif
-    └── Qcao02.gif
+    ├── LogoTT.gif      # Header logo
+    ├── Nen_banner.jpg  # Banner artwork
+    ├── Qcao01.gif      # First advertisement image
+    └── Qcao02.gif      # Second advertisement image
 ```
 
 ## How to Run
 
-Open `index.html` in a browser, or open the exercise folder in VS Code and run it with Live Server.
+Open `index.html` in a modern web browser. Keep the `css` and `images` folders beside it so its linked resources remain available. You can also open `ex21` in VS Code and use Live Server.
 
 ## Author
 
