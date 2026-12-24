@@ -1,0 +1,129 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 20px;
+    background-color: #F1F5F9;
+    color: #334155;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.the-form {
+    width: 660px;
+    max-width: 100%;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.the-form header {
+    padding: 20px 26px;
+    background-color: #0F766E;
+    color: #FFFFFF;
+}
+
+.the-form h1 {
+    margin: 0 0 4px;
+    font-size: 24px;
+}
+
+.the-form header p {
+    margin: 0;
+}
+
+form {
+    padding: 26px;
+}
+
+.dong-2-cot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.o-nhap {
+    min-width: 0;
+}
+
+.o-nhap label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 700;
+}
+
+.o-nhap input,
+.o-nhap select,
+.o-nhap textarea {
+    display: block;
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #CBD5E1;
+    border-radius: 6px;
+    background-color: #FFFFFF;
+    color: #334155;
+    font: inherit;
+}
+
+.o-nhap textarea {
+    resize: vertical;
+}
+
+.dong-dong-y {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 18px 0;
+}
+
+.dong-dong-y input {
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    accent-color: #0F766E;
+}
+
+.dong-dong-y label {
+    cursor: pointer;
+}
+
+.nhom-nut {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.nhom-nut button {
+    padding: 10px 20px;
+    border: 0;
+    border-radius: 6px;
+    font: inherit;
+    cursor: pointer;
+}
+
+.nut-gui {
+    background-color: #0F766E;
+    color: #FFFFFF;
+}
+
+.nut-nhap-lai {
+    background-color: #E2E8F0;
+    color: #334155;
+}
+
+@media (max-width: 480px) {
+    .dong-2-cot {
+        grid-template-columns: 1fr;
+    }
+
+    form {
+        padding: 20px;
+    }
+}
