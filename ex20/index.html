@@ -3,76 +3,48 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Phòng thử nghiệm hiệu ứng ảnh</title>
+    <title>Hệ thống bài tập Lập trình Web</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <main class="phong-thu">
-        <div class="khung-anh">
-            <img
-                id="anh-hoa"
-                class="gray"
-                src="images/hoahong.gif"
-                alt="Hoa hồng"
-            >
-            <p class="chu-nghe-thuat">Special For You</p>
-        </div>
+    <div class="khung-4-vung">
+        <header class="banner">
+            <img src="images/LogoTT.gif" alt="Logo">
+            <h1>Hệ thống bài tập Lập trình Web</h1>
+        </header>
 
-        <div class="thanh-nut" role="group" aria-label="Chọn hiệu ứng ảnh">
-            <button type="button" data-effect="gray" class="dang-chon" aria-pressed="true">Gray</button>
-            <button type="button" data-effect="xray" aria-pressed="false">Xray</button>
-            <button type="button" data-effect="invert" aria-pressed="false">Invert</button>
-            <button type="button" data-effect="flip-h" aria-pressed="false">FlipH</button>
-            <button type="button" data-effect="flip-v" aria-pressed="false">FlipV</button>
-            <button type="button" data-effect="glow" aria-pressed="false">Glow</button>
-            <button type="button" data-effect="shadow" aria-pressed="false">Shadow</button>
-            <button type="button" data-effect="bold-shadow" aria-pressed="false">Bold Shadow</button>
-            <button type="button" data-effect="drop-shadow" aria-pressed="false">DropShadow</button>
-            <button type="button" data-effect="blur" aria-pressed="false">Blur</button>
-            <button type="button" data-effect="wave" aria-pressed="false">Wave</button>
-            <button type="button" data-effect="mask" aria-pressed="false">Mask</button>
-            <button type="button" data-effect="alpha" aria-pressed="false">Alpha</button>
-        </div>
-    </main>
+        <nav class="menu-doc" aria-label="Chuyên mục bài học">
+            <a href="#html">Ngôn ngữ HTML</a>
+            <a href="#javascript">Ngôn ngữ JavaScript</a>
+            <a href="#doi-tuong">Các đối tượng trong JavaScript</a>
+            <a href="#css">CSS và bố cục hiện đại</a>
+        </nav>
 
-    <svg class="bo-loc-svg" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <defs>
-            <filter id="song" x="-20%" y="-20%" width="140%" height="140%">
-                <feTurbulence
-                    type="turbulence"
-                    baseFrequency="0.01 0.06"
-                    numOctaves="1"
-                    seed="3"
-                    result="nhieu"
-                />
-                <feDisplacementMap
-                    in="SourceGraphic"
-                    in2="nhieu"
-                    scale="12"
-                    xChannelSelector="R"
-                    yChannelSelector="G"
-                />
-            </filter>
-        </defs>
-    </svg>
+        <main>
+            <section id="html">
+                <h2>Bài tập HTML cơ bản</h2>
 
-    <script>
-        const anh = document.getElementById("anh-hoa");
-        const cacNut = document.querySelectorAll(".thanh-nut button");
+                <ul class="hop-vang">
+                    <li>Đảo chuỗi</li>
+                    <li>Phân tích chuỗi</li>
+                    <li>Tìm và thay thế</li>
+                </ul>
 
-        cacNut.forEach(function (nut) {
-            nut.addEventListener("click", function () {
-                anh.className = nut.dataset.effect;
+                <div class="khung-nd">
+                    <p>Thiết kế trang web có nội dung như sau:</p>
 
-                cacNut.forEach(function (nutKhac) {
-                    nutKhac.classList.remove("dang-chon");
-                    nutKhac.setAttribute("aria-pressed", "false");
-                });
+                    <div class="loi-chao">
+                        <p>Trung Tâm Tin học – ĐH-KHTN</p>
+                        <p>Chào mừng các bạn đến với ngôn ngữ HTML</p>
+                    </div>
+                </div>
+            </section>
+        </main>
 
-                nut.classList.add("dang-chon");
-                nut.setAttribute("aria-pressed", "true");
-            });
-        });
-    </script>
+        <aside class="quang-cao" aria-label="Quảng cáo">
+            <img src="images/Qcao01.gif" alt="Quảng cáo 1">
+            <img src="images/Qcao02.gif" alt="Quảng cáo 2">
+        </aside>
+    </div>
 </body>
 </html>
