@@ -1,11 +1,33 @@
+:root {
+    --club-card-width: 720px;
+    --club-header-text: #FFFFFF;
+    --club-choice-color: #0D6EFD;
+    --club-choice-size: 16px;
+    --club-choice-gap: 24px;
+    --club-mobile-padding: 16px;
+}
+
 .club-card {
     width: 100%;
-    max-width: 720px;
+    max-width: var(--club-card-width);
 }
 
 .club-card .card-header {
-    color: #FFFFFF;
+    color: var(--club-header-text);
     font-size: 18px;
+    overflow-wrap: anywhere;
+}
+
+.form-field {
+    min-width: 0;
+}
+
+.form-control {
+    max-width: 100%;
+}
+
+textarea.form-control {
+    resize: vertical;
 }
 
 .nhom-ky-nang {
@@ -28,7 +50,7 @@
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 12px 24px;
+    gap: 12px var(--club-choice-gap);
 }
 
 .lua-chon {
@@ -45,10 +67,10 @@
     appearance: auto;
     position: static;
     flex: 0 0 auto;
-    width: 16px;
-    height: 16px;
+    width: var(--club-choice-size);
+    height: var(--club-choice-size);
     margin: 0;
-    accent-color: #0D6EFD;
+    accent-color: var(--club-choice-color);
 }
 
 .lua-chon span {
@@ -69,6 +91,7 @@
 
 .dong-cam-ket span {
     min-width: 0;
+    overflow-wrap: anywhere;
 }
 
 .nhom-nut {
@@ -80,4 +103,27 @@
 
 #ketQua {
     overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    main.container {
+        padding-inline: 12px;
+    }
+
+    .club-card .card-header,
+    .club-card .card-body {
+        padding: var(--club-mobile-padding);
+    }
+
+    .club-card .card-header {
+        font-size: 17px;
+    }
+
+    .cac-ky-nang {
+        gap: 12px 16px;
+    }
+
+    .nhom-nut > button {
+        flex: 1 1 120px;
+    }
 }
