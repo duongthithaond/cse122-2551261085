@@ -1,4 +1,70 @@
+:root {
+    --travel-page-bg: #F8FAFC;
+    --travel-image-height: 180px;
+    --travel-image-height-mobile: 160px;
+    --travel-mobile-padding: 16px;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100dvh;
+    margin: 0;
+    background-color: var(--travel-page-bg);
+}
+
+body > nav,
+body > footer {
+    flex-shrink: 0;
+}
+
+body > main {
+    flex: 1;
+    min-width: 0;
+}
+
+.card {
+    min-width: 0;
+}
+
 .card-img-top {
-    height: 180px;
+    height: var(--travel-image-height);
     object-fit: cover;
+}
+
+.card-title,
+.card-text {
+    overflow-wrap: anywhere;
+}
+
+footer {
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    main.container {
+        padding-inline: var(--travel-mobile-padding);
+    }
+
+    .hero {
+        padding: var(--travel-mobile-padding);
+    }
+
+    #hero-title {
+        font-size: 26px;
+        line-height: 1.25;
+    }
+
+    .card-img-top {
+        height: var(--travel-image-height-mobile);
+    }
+
+    .navbar-brand {
+        font-size: 18px;
+    }
+
+    .drawer {
+        max-width: 100%;
+    }
 }
