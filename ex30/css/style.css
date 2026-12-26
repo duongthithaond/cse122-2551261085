@@ -1,0 +1,38 @@
+.sidebar {
+    width: 230px;
+    flex: 0 0 230px;
+}
+
+.noi-dung {
+    min-width: 0;
+}
+
+.thanh-tieu-de {
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.progress {
+    height: 6px;
+}
+
+.muc-80 {
+    width: 80%;
+}
+
+.muc-75 {
+    width: 75%;
+}
+
+.muc-25 {
+    width: 25%;
+}
+
+.muc-78 {
+    width: 78%;
+}
+
+.dong-tien-do {
+    flex-wrap: wrap;
+    gap: 8px;
+}
