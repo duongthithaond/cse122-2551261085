@@ -1,28 +1,60 @@
-﻿# Exercise 22: Light and Dark Mode
+# Exercise 22: Light and Dark Theme Switch
 
 ## Introduction
 
-This exercise demonstrates a light/dark theme switch. The page contains explanatory cards and a switch control. The JavaScript toggles a theme class on the document body, updates the switch's accessible state, and changes the status message. CSS variables and theme styles are kept in a separate stylesheet.
+This page demonstrates a light/dark theme switch. Clicking the switch toggles the `toi` class on the page body, updates the switch's accessible state, and changes the status text. CSS custom properties and transitions provide the theme colors and visual change.
+
+## Technologies
+
+- HTML5
+- CSS3 custom properties and transitions
+- JavaScript
+- Accessible switch state with `aria-checked`
+
+## Features
+
+- Clickable light/dark theme switch
+- Theme colors controlled by CSS custom properties
+- Status text updates when the selected theme changes
+- Responsive page width
 
 ## Project Structure
 
 ```text
 ex22/
-├── index.html          # Page content and theme switch control
+├── index.html
 ├── css/
-│   └── style.css       # Theme variables, layout, and transitions
-└── js/
-    └── script.js       # Theme toggle behavior and status message
+│   └── style.css
+├── js/
+│   └── script.js
+├── docs/
+│   └── screenshots/
+│       ├── demo-dark.png
+│       ├── demo-desktop.png
+│       └── demo-mobile.png
+└── README.md
 ```
 
 ## How to Run
 
-Open `index.html` in a modern browser with JavaScript enabled. Keep the `css` and `js` folders beside the HTML file so both linked files load correctly. You can also open `ex22` in VS Code and use Live Server.
+Install Node.js and npm, then run:
+
+```bash
+cd ex22
+npx serve .
+```
+
+Open the localhost address printed in Terminal. You can also open `index.html` with Live Server in VS Code.
+
+## Screenshots
+
+![Desktop Preview](docs/screenshots/demo-desktop.png)
+
+![Mobile Preview](docs/screenshots/demo-mobile.png)
+
+![Dark Preview](docs/screenshots/demo-dark.png)
 
 ## Author
 
-Duong Thi Thao
-
-## Screenshot
-
-No actual screenshot is included in this exercise folder.
+- Name: Duong Thi Thao
+- Course: CSE122
