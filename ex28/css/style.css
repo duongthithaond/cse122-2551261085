@@ -1,0 +1,13 @@
+.khung-trang {
+    max-width: 900px;
+}
+
+.carousel-item img {
+    height: 360px;
+    object-fit: cover;
+}
+
+.chu-thich {
+    max-width: 90%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
