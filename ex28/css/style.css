@@ -1,13 +1,74 @@
+:root {
+    --destination-width: 900px;
+    --destination-image-height: 360px;
+    --destination-image-height-mobile: 240px;
+    --destination-caption-bg: rgba(0, 0, 0, 0.5);
+    --destination-mobile-padding: 16px;
+}
+
 .khung-trang {
-    max-width: 900px;
+    max-width: var(--destination-width);
+}
+
+.carousel-item {
+    min-width: 0;
 }
 
 .carousel-item img {
-    height: 360px;
+    height: var(--destination-image-height);
     object-fit: cover;
 }
 
 .chu-thich {
+    width: max-content;
     max-width: 90%;
-    background-color: rgba(0, 0, 0, 0.5);
+    background-color: var(--destination-caption-bg);
+    overflow-wrap: anywhere;
+}
+
+.tab-content,
+.tab-pane {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    .khung-trang {
+        padding-inline: var(--destination-mobile-padding);
+    }
+
+    .khung-trang > h1 {
+        font-size: 25px;
+    }
+
+    .carousel-item img {
+        height: var(--destination-image-height-mobile);
+    }
+
+    .chu-thich {
+        width: 85%;
+        padding: 8px 10px;
+    }
+
+    .chu-thich h2 {
+        font-size: 16px;
+    }
+
+    .chu-thich p {
+        font-size: 13px;
+        line-height: 1.4;
+    }
+
+    .nav-pills {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-pills .nav-link {
+        padding: 8px 12px;
+    }
+
+    .tab-content {
+        padding: var(--destination-mobile-padding);
+    }
 }
