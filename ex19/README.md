@@ -1,28 +1,56 @@
-﻿# Exercise 19: Mũi Né
+# Exercise 19: Mũi Né Destination Article
 
 ## Introduction
 
-This exercise is a Vietnamese destination article about Mũi Né and Phan Thiết. It introduces the area's beaches, sand dunes, and climate, with selected place names emphasized in the text. A local photograph sits beside the article content, and a separate stylesheet controls the layout.
+This page introduces Mũi Né and Phan Thiết through a short Vietnamese travel article. It pairs the text with a photograph and highlights selected place names. The layout places the image beside the article on wide screens and stacks them on narrow screens.
+
+## Technologies
+
+- HTML5
+- CSS3
+- CSS Grid
+- Responsive CSS media query
+
+## Features
+
+- Mũi Né and Phan Thiết article content
+- Local Mũi Né photograph
+- Responsive image-and-article layout
 
 ## Project Structure
 
 ```text
 ex19/
-├── index.html          # Destination article and page structure
+├── index.html
 ├── css/
-│   └── style.css       # Article layout and visual styles
-└── images/
-    └── muine.jpg       # Mũi Né photograph
+│   └── style.css
+├── images/
+│   └── muine.jpg
+├── docs/
+│   └── screenshots/
+│       ├── demo-desktop.png
+│       └── demo-mobile.png
+└── README.md
 ```
 
 ## How to Run
 
-Open `index.html` in a modern web browser. Keep the `css` and `images` folders beside it so the linked stylesheet and photograph resolve correctly. You can also open `ex19` in VS Code and use Live Server.
+Install Node.js and npm, then run:
+
+```bash
+cd ex19
+npx serve .
+```
+
+Open the localhost address printed in Terminal. You can also open `index.html` with Live Server in VS Code.
+
+## Screenshots
+
+![Desktop Preview](docs/screenshots/demo-desktop.png)
+
+![Mobile Preview](docs/screenshots/demo-mobile.png)
 
 ## Author
 
-Duong Thi Thao
-
-## Screenshot
-
-No actual screenshot is included in this exercise folder.
+- Name: Duong Thi Thao
+- Course: CSE122
