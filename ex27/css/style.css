@@ -1,4 +1,68 @@
+:root {
+    --landmark-page-bg: #F8FAFC;
+    --landmark-image-height: 175px;
+    --landmark-image-height-mobile: 190px;
+    --landmark-mobile-padding: 16px;
+}
+
+body {
+    background-color: var(--landmark-page-bg);
+}
+
+.card {
+    min-width: 0;
+}
+
 .card-img-top {
-    height: 175px;
+    height: var(--landmark-image-height);
     object-fit: cover;
+}
+
+.card-title,
+.card-text,
+.dialog-body,
+.accordion-body {
+    overflow-wrap: anywhere;
+}
+
+#md {
+    max-width: calc(100% - 32px);
+}
+
+@media (max-width: 600px) {
+    main.container {
+        padding-inline: var(--landmark-mobile-padding);
+    }
+
+    main > h1 {
+        font-size: 25px;
+    }
+
+    .card-img-top {
+        height: var(--landmark-image-height-mobile);
+    }
+
+    .card-body {
+        padding: var(--landmark-mobile-padding);
+    }
+
+    .accordion-header,
+    .accordion-body {
+        padding: var(--landmark-mobile-padding);
+    }
+
+    #md .dialog-header,
+    #md .dialog-body,
+    #md .dialog-footer {
+        padding: var(--landmark-mobile-padding);
+    }
+
+    #dTitle {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    #md .btn-close {
+        flex-shrink: 0;
+    }
 }
