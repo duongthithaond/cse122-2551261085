@@ -1,26 +1,56 @@
-﻿# Exercise 24: Course Pricing Plans
+# Exercise 24: CSE.TLU Travel Landing Page
 
 ## Introduction
 
-This exercise presents three course pricing plans: Starter, Pro, and Team. Each plan displays its tier, price, and included features, with the Pro option visually highlighted. The page structure is in HTML and the plan cards are styled through a separate CSS file.
+This page presents a CSE.TLU Travel landing page with a navigation bar, a “Khám phá Việt Nam” hero section, three destination cards, and a footer. The cards reference local destination photographs, but the current ex24 folder does not contain an `images/` directory.
+
+## Technologies
+
+- HTML5
+- CSS3
+- Bootstrap 6.0.0-alpha.2 CSS and JavaScript bundle from jsDelivr
+- Responsive Bootstrap layout utilities
+
+## Features
+
+- Navigation links for the home, destination, and contact sections
+- Hero section introducing the travel page
+- Three destination cards for Hạ Long Bay, Bản Giốc Waterfall, and Fansipan
+- The image elements reference `images/1-vinh-ha-long.jpg`, `images/3-thac-ban-gioc.jpg`, and `images/4-fansipan.jpg`; those files are not present in ex24
+- Footer with course branding
 
 ## Project Structure
 
 ```text
 ex24/
-├── index.html          # Pricing plan content and card structure
-└── css/
-    └── style.css       # Plan card layout and visual styles
+├── index.html
+├── css/
+│   └── style.css
+├── docs/
+│   └── screenshots/
+│       ├── demo-desktop.png
+│       └── demo-mobile.png
+└── README.md
 ```
 
 ## How to Run
 
-Open `index.html` in a modern web browser. Keep the `css` folder beside it so the linked stylesheet loads correctly. You can also open `ex24` in VS Code and use Live Server.
+Install Node.js and npm, then run:
+
+```bash
+cd ex24
+npx serve .
+```
+
+Open the localhost address printed in Terminal. Bootstrap is loaded from jsDelivr, so an internet connection is needed for its styles and JavaScript bundle. You can also open `index.html` with Live Server in VS Code.
+
+## Screenshots
+
+![Desktop Preview](docs/screenshots/demo-desktop.png)
+
+![Mobile Preview](docs/screenshots/demo-mobile.png)
 
 ## Author
 
-Duong Thi Thao
-
-## Screenshot
-
-No actual screenshot is included in this exercise folder.
+- Name: Duong Thi Thao
+- Course: CSE122
