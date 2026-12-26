@@ -1,6 +1,17 @@
+:root {
+    --admin-sidebar-width: 230px;
+    --admin-sidebar-bg: #182027;
+    --admin-sidebar-text: #FFFFFF;
+    --admin-progress-height: 6px;
+    --admin-mobile-padding: 16px;
+    --admin-layout-gap: 16px;
+}
+
 .sidebar {
-    width: 230px;
-    flex: 0 0 230px;
+    width: var(--admin-sidebar-width);
+    flex: 0 0 var(--admin-sidebar-width);
+    background-color: var(--admin-sidebar-bg);
+    color: var(--admin-sidebar-text);
 }
 
 .noi-dung {
@@ -9,11 +20,16 @@
 
 .thanh-tieu-de {
     flex-wrap: wrap;
-    gap: 16px;
+    gap: var(--admin-layout-gap);
+}
+
+.thanh-tieu-de h2 {
+    min-width: 0;
+    overflow-wrap: anywhere;
 }
 
 .progress {
-    height: 6px;
+    height: var(--admin-progress-height);
 }
 
 .muc-80 {
@@ -35,4 +51,52 @@
 .dong-tien-do {
     flex-wrap: wrap;
     gap: 8px;
+}
+
+.dong-tien-do > span:first-child {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    .sidebar {
+        width: 100%;
+        flex: 0 0 100%;
+        padding: var(--admin-mobile-padding);
+    }
+
+    .sidebar h1 {
+        margin-bottom: 12px;
+        padding-bottom: 12px;
+    }
+
+    .sidebar .nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .sidebar .nav-link {
+        padding: 8px 12px;
+    }
+
+    .noi-dung {
+        width: 100%;
+        flex: 0 0 100%;
+        padding: var(--admin-mobile-padding);
+    }
+
+    .thanh-tieu-de h2 {
+        font-size: 23px;
+    }
+
+    .dong-tien-do {
+        align-items: flex-start;
+    }
+
+    .dong-tien-do .badge {
+        white-space: normal;
+        text-align: left;
+        line-height: 1.4;
+    }
 }
