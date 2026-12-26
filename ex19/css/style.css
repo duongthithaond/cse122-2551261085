@@ -1,3 +1,14 @@
+:root {
+    --color-page: #FFFFFF;
+    --color-text: #222222;
+    --color-title: #C9A227;
+    --color-border: #E07B00;
+    --color-highlight: #C62828;
+    --image-width: 300px;
+    --article-width: 880px;
+    --column-gap: 28px;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -5,51 +16,56 @@
 body {
     margin: 0;
     padding: 32px 20px;
-    background-color: #FFFFFF;
-    color: #222222;
+    background-color: var(--color-page);
+    color: var(--color-text);
     font-family: "Times New Roman", serif;
     font-size: 16px;
     line-height: 1.6;
 }
 
-.khung-trang {
-    width: 900px;
+.bai-viet {
+    display: grid;
+    grid-template-columns: var(--image-width) minmax(0, 1fr);
+    align-items: start;
+    gap: var(--column-gap);
+    width: var(--article-width);
     max-width: 100%;
     margin: 0 auto;
 }
 
-.dia-danh {
-    display: grid;
-    grid-template-columns: 300px 1fr;
-    gap: 24px;
-    align-items: start;
-}
-
-.anh-mui-ne {
-    display: block;
-    width: 100%;
-    height: auto;
-    border-radius: 8px;
-    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
-}
-
-.cot-phai {
+.cot-anh {
     min-width: 0;
 }
 
-h1 {
+.cot-anh img {
+    display: block;
+    width: var(--image-width);
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.cot-noi-dung {
+    min-width: 0;
+}
+
+.cot-noi-dung h1 {
     margin: 0 0 14px;
-    color: #C9A227;
+    color: var(--color-title);
     font-size: 28px;
     font-weight: 700;
     line-height: 1.3;
-    text-shadow: 2px 2px 3px rgba(0, 0, 0, 0.25);
+    text-shadow:
+        1px 1px 0 #FFFFFF,
+        2px 2px 4px rgba(0, 0, 0, 0.25);
 }
 
 .noi-dung {
-    padding: 16px;
-    border: 2px dashed #E0B700;
+    padding: 20px;
+    border: 2px dashed var(--color-border);
     border-radius: 8px;
+    overflow-wrap: anywhere;
 }
 
 .noi-dung p {
@@ -60,6 +76,30 @@ h1 {
     margin-bottom: 0;
 }
 
-.noi-dung strong {
-    color: #C0392B;
+.nhan-do {
+    color: var(--color-highlight);
+    font-weight: 700;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 16px;
+    }
+
+    .bai-viet {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .cot-anh img {
+        margin-inline: auto;
+    }
+
+    .cot-noi-dung h1 {
+        font-size: 24px;
+    }
+
+    .noi-dung {
+        padding: 16px;
+    }
 }
