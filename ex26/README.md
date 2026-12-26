@@ -55,6 +55,8 @@ Open the localhost address printed in Terminal. Bootstrap is loaded from jsDeliv
 
 ![Mobile Preview](docs/screenshots/demo-mobile.png)
 
+![Dark Preview](docs/screenshots/demo-dark.png)
+
 ## Author
 
 - Name: Duong Thi Thao
