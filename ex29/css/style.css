@@ -1,13 +1,55 @@
+:root {
+    --results-table-min-width: 650px;
+    --results-title-gap: 12px;
+    --results-mobile-padding: 16px;
+}
+
 .thanh-tieu-de {
     flex-wrap: wrap;
-    gap: 12px;
+    gap: var(--results-title-gap);
+}
+
+.thanh-tieu-de h1 {
+    min-width: 0;
+    overflow-wrap: anywhere;
 }
 
 .bang-diem {
-    min-width: 650px;
+    min-width: var(--results-table-min-width);
 }
 
 .bang-diem th,
 .bang-diem td {
     white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+    main.container {
+        padding-inline: 12px;
+    }
+
+    .card-body {
+        padding: var(--results-mobile-padding);
+    }
+
+    .thanh-tieu-de h1 {
+        font-size: 21px;
+    }
+
+    .thanh-tieu-de .badge {
+        white-space: normal;
+        line-height: 1.4;
+    }
+
+    .bang-diem {
+        font-size: 13px;
+    }
+
+    .pagination {
+        flex-wrap: wrap;
+    }
+
+    .pagination .page-link {
+        padding: 8px 10px;
+    }
 }
