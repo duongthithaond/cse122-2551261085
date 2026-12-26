@@ -1,0 +1,13 @@
+.thanh-tieu-de {
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.bang-diem {
+    min-width: 650px;
+}
+
+.bang-diem th,
+.bang-diem td {
+    white-space: nowrap;
+}
