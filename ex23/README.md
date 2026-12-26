@@ -1,33 +1,61 @@
-﻿# Exercise 23: Hover Image Gallery
+# Exercise 23: Vietnamese Destination Hover Gallery
 
 ## Introduction
 
-This exercise presents a responsive gallery of six Vietnamese destinations. Each image is shown in a figure with a caption overlay that appears as part of the hover treatment. The page uses local photographs and a separate stylesheet for the grid, image sizing, and hover presentation.
+This page displays six Vietnamese destinations in an image gallery. Each photograph has a caption overlay, and hovering over a card enlarges its image. The gallery uses a three-column CSS Grid layout on wide screens.
+
+## Technologies
+
+- HTML5 figure and caption elements
+- CSS3
+- CSS Grid
+- CSS transitions and hover selectors
+
+## Features
+
+- Six destination photographs with text captions
+- Image zoom transition on hover
+- Caption gradient overlay
 
 ## Project Structure
 
 ```text
 ex23/
-├── index.html          # Gallery figures, images, and captions
+├── index.html
 ├── css/
-│   └── style.css       # Responsive grid and hover styles
-└── images/
-    ├── 1-vinh-ha-long.jpg
-    ├── 2-son-doong.jpg
-    ├── 3-thac-ban-gioc.jpg
-    ├── 4-fansipan.jpg
-    ├── 5-mekong.jpg
-    └── 6-phong-nha.jpg
+│   └── style.css
+├── images/
+│   ├── 1-vinh-ha-long.jpg
+│   ├── 2-son-doong.jpg
+│   ├── 3-thac-ban-gioc.jpg
+│   ├── 4-fansipan.jpg
+│   ├── 5-mekong.jpg
+│   └── 6-phong-nha.jpg
+├── docs/
+│   └── screenshots/
+│       ├── demo-desktop.png
+│       └── demo-mobile.png
+└── README.md
 ```
 
 ## How to Run
 
-Open `index.html` in a modern web browser. Keep the `css` and `images` folders beside it so the stylesheet and all six gallery photographs load from their relative paths. You can also open `ex23` in VS Code and use Live Server.
+Install Node.js and npm, then run:
+
+```bash
+cd ex23
+npx serve .
+```
+
+Open the localhost address printed in Terminal. You can also open `index.html` with Live Server in VS Code.
+
+## Screenshots
+
+![Desktop Preview](docs/screenshots/demo-desktop.png)
+
+![Mobile Preview](docs/screenshots/demo-mobile.png)
 
 ## Author
 
-Duong Thi Thao
-
-## Screenshot
-
-No actual screenshot is included in this exercise folder.
+- Name: Duong Thi Thao
+- Course: CSE122
