@@ -1,28 +1,56 @@
-﻿# Exercise 20: Image Effects
+# Exercise 20: Web Programming Topics Page
 
 ## Introduction
 
-This exercise demonstrates visual effects applied to a rose image. Visitors can choose an effect from a row of buttons; the page updates the image class and the selected button state. The interaction code is embedded in `index.html`, while the page appearance is defined in a separate stylesheet.
+This page presents a small Web Programming topics layout. It includes a title banner, a vertical list of topic links, a basic HTML exercise example, and an advertisement area. The current stylesheet and HTML content do not fully match, and some image paths in the HTML point to files that are absent from this exercise folder.
+
+## Technologies
+
+- HTML5
+- CSS3
+
+## Features
+
+- Title banner for the Web Programming exercise system
+- Vertical topic menu
+- Basic HTML exercise list and sample welcome content
+- Advertisement image elements in the page markup
+- The HTML references `LogoTT.gif`, `Qcao01.gif`, and `Qcao02.gif`; those files are missing. The `images/` folder currently contains `hoahong.gif` only.
 
 ## Project Structure
 
 ```text
 ex20/
-├── index.html          # Image, effect controls, and inline JavaScript
+├── index.html
 ├── css/
-│   └── style.css       # Layout, buttons, and image effect styles
-└── images/
-    └── hoahong.gif     # Rose image used by the demo
+│   └── style.css
+├── images/
+│   └── hoahong.gif
+├── docs/
+│   └── screenshots/
+│       ├── demo-desktop.png
+│       └── demo-mobile.png
+└── README.md
 ```
 
 ## How to Run
 
-Open `index.html` in a modern browser with JavaScript enabled. Keep the `css` and `images` folders beside the HTML file so the stylesheet and rose image load correctly. You can also use Live Server in VS Code.
+Install Node.js and npm, then run:
+
+```bash
+cd ex20
+npx serve .
+```
+
+Open the localhost address printed in Terminal. You can also open `index.html` with Live Server in VS Code.
+
+## Screenshots
+
+![Desktop Preview](docs/screenshots/demo-desktop.png)
+
+![Mobile Preview](docs/screenshots/demo-mobile.png)
 
 ## Author
 
-Duong Thi Thao
-
-## Screenshot
-
-No actual screenshot is included in this exercise folder.
+- Name: Duong Thi Thao
+- Course: CSE122
