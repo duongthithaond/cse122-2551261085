@@ -25,19 +25,18 @@ This exercise provides a registration form for a Web Programming club. Visitors 
 
 ```text
 ex26/
-├── index.html
 ├── css/
 │   └── style.css
-├── js/
-│   └── script.js
-├── docs/
+├── images/
 │   └── screenshots/
 │       ├── demo-dark.png
 │       ├── demo-desktop.png
 │       └── demo-mobile.png
+├── js/
+│   └── script.js
+├── index.html
 └── README.md
 ```
-
 ## How to Run
 
 Install Node.js and npm, then run:
@@ -51,11 +50,11 @@ Open the localhost address printed in Terminal. Bootstrap is loaded from jsDeliv
 
 ## Screenshots
 
-![Desktop Preview](docs/screenshots/demo-desktop.png)
+![Desktop Preview](images/screenshots/demo-desktop.png)
 
-![Mobile Preview](docs/screenshots/demo-mobile.png)
+![Mobile Preview](images/screenshots/demo-mobile.png)
 
-![Dark Preview](docs/screenshots/demo-dark.png)
+![Dark Preview](images/screenshots/demo-dark.png)
 
 ## Author
 
