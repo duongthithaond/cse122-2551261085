@@ -1,0 +1,127 @@
+:root {
+  --color-body-bg: #eef2f7;
+  --color-case-bg: #111827;
+  --color-screen-bg: #022c22;
+  --color-screen-text: #4ade80;
+  --color-num-bg: #25313f;
+  --color-op-bg: #0d6efd;
+  --color-clear-bg: #dc2626;
+  --color-eq-bg: #16a34a;
+  --color-text-light: #ffffff;
+  --color-shadow: rgba(0, 0, 0, 0.5);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  background-color: var(--color-body-bg);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.may-tinh {
+  width: 320px;
+  max-width: 100%;
+  background-color: var(--color-case-bg);
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 20px 50px var(--color-shadow);
+}
+
+.man-hinh {
+  background-color: var(--color-screen-bg);
+  color: var(--color-screen-text);
+  font-family: "Courier New", monospace;
+  text-align: right;
+  border-radius: 10px;
+  padding: 14px;
+  margin-bottom: 14px;
+  overflow: hidden;
+}
+
+.phep-tinh {
+  font-size: 15px;
+  min-height: 22px;
+  opacity: 0.9;
+  word-break: break-all;
+}
+
+.ket-qua {
+  font-size: 34px;
+  font-weight: bold;
+  line-height: 1.2;
+  margin-top: 6px;
+  word-break: break-all;
+}
+
+.luoi-phim {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 9px;
+}
+
+.nut {
+  border: none;
+  border-radius: 10px;
+  padding: 14px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-text-light);
+  cursor: pointer;
+  transition: transform 0.08s ease, filter 0.15s ease;
+}
+
+.nut:hover {
+  filter: brightness(1.1);
+}
+
+.nut:active {
+  transform: scale(0.97);
+}
+
+.so {
+  background-color: var(--color-num-bg);
+}
+
+.op {
+  background-color: var(--color-op-bg);
+}
+
+.xoa {
+  background-color: var(--color-clear-bg);
+}
+
+.bang {
+  background-color: var(--color-eq-bg);
+}
+
+.rong {
+  grid-column: span 2;
+}
+
+@media (max-width: 640px) {
+  body {
+    padding: 12px;
+  }
+
+  .may-tinh {
+    width: 100%;
+    max-width: 360px;
+    padding: 14px;
+  }
+
+  .ket-qua {
+    font-size: 30px;
+  }
+
+  .nut {
+    padding: 13px 0;
+  }
+}
