@@ -22,17 +22,16 @@ This exercise displays a sample student results table for a semester. It include
 
 ```text
 ex29/
-├── index.html
 ├── css/
 │   └── style.css
-├── docs/
+├── images/
 │   └── screenshots/
 │       ├── demo-dark.png
 │       ├── demo-desktop.png
 │       └── demo-mobile.png
+├── index.html
 └── README.md
 ```
-
 ## How to Run
 
 Install Node.js and npm, then run these commands in Terminal:
@@ -46,11 +45,11 @@ Open the localhost URL printed by the command in your browser. Bootstrap is load
 
 ## Screenshots
 
-![Desktop Preview](docs/screenshots/demo-desktop.png)
+![Desktop Preview](images/screenshots/demo-desktop.png)
 
-![Mobile Preview](docs/screenshots/demo-mobile.png)
+![Mobile Preview](images/screenshots/demo-mobile.png)
 
-![Dark Preview](docs/screenshots/demo-dark.png)
+![Dark Preview](images/screenshots/demo-dark.png)
 
 ## Author
 
