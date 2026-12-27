@@ -22,21 +22,19 @@ This exercise presents three Vietnamese landmarks as responsive cards. Each card
 
 ```text
 ex27/
-├── index.html
 ├── css/
 │   └── style.css
 ├── images/
+│   ├── screenshots/
+│   │   ├── demo-dark.png
+│   │   ├── demo-desktop.png
+│   │   └── demo-mobile.png
 │   ├── 2-son-doong.jpg
 │   ├── 5-mekong.jpg
 │   └── 6-phong-nha.jpg
-├── docs/
-│   └── screenshots/
-│       ├── demo-dark.png
-│       ├── demo-desktop.png
-│       └── demo-mobile.png
+├── index.html
 └── README.md
 ```
-
 ## How to Run
 
 Install Node.js and npm, then run these commands in Terminal:
@@ -50,11 +48,11 @@ Open the localhost URL printed by the command in your browser. The page loads Bo
 
 ## Screenshots
 
-![Desktop Preview](docs/screenshots/demo-desktop.png)
+![Desktop Preview](images/screenshots/demo-desktop.png)
 
-![Mobile Preview](docs/screenshots/demo-mobile.png)
+![Mobile Preview](images/screenshots/demo-mobile.png)
 
-![Dark Preview](docs/screenshots/demo-dark.png)
+![Dark Preview](images/screenshots/demo-dark.png)
 
 ## Author
 
