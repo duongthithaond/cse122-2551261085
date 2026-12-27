@@ -1,0 +1,131 @@
+:root {
+  --color-bg: #fff7ed;
+  --color-surface: #ffffff;
+  --color-border-form: #fed7aa;
+  --color-primary: #c2410c;
+  --color-primary-hover: #9a3412;
+  --color-text: #1f2937;
+  --color-muted: #6b7280;
+  --color-error: #dc2626;
+  --color-error-bg: #fef2f2;
+  --color-ok: #16a34a;
+  --color-text-light: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--color-bg);
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--color-text);
+}
+
+.the-dk {
+  width: 560px;
+  max-width: 100%;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border-form);
+  border-radius: 12px;
+  padding: 28px 32px;
+}
+
+.the-dk h1 {
+  margin: 0 0 6px;
+  font-size: 24px;
+  color: var(--color-primary);
+}
+
+.mo-ta {
+  margin: 0 0 22px;
+  font-size: 14px;
+  color: var(--color-muted);
+}
+
+.nhom-truong {
+  margin-bottom: 16px;
+}
+
+.nhom-truong label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.nhom-truong input {
+  width: 100%;
+  padding: 11px 14px;
+  font-size: 15px;
+  border: 1px solid var(--color-border-form);
+  border-radius: 8px;
+  outline: none;
+  background-color: var(--color-surface);
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.nhom-truong input.loi {
+  border: 2px solid var(--color-error);
+  background-color: var(--color-error-bg);
+}
+
+.nhom-truong input.ok {
+  border: 2px solid var(--color-ok);
+  background-color: var(--color-surface);
+}
+
+.tb {
+  margin-top: 6px;
+  font-size: 13px;
+  min-height: 18px;
+}
+
+.tb.loi {
+  color: var(--color-error);
+}
+
+.tb.ok {
+  color: var(--color-ok);
+}
+
+.nut-dang-ky {
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px 16px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-text-light);
+  background-color: var(--color-primary);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.nut-dang-ky:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.tb-tong {
+  margin-top: 14px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-ok);
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  body {
+    padding: 12px;
+  }
+
+  .the-dk {
+    padding: 20px 16px;
+  }
+}
