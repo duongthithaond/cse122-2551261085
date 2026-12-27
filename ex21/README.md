@@ -22,21 +22,19 @@ This page introduces basic Web Programming topics with a banner, a vertical topi
 
 ```text
 ex21/
-├── index.html
 ├── css/
 │   └── style.css
 ├── images/
+│   ├── screenshots/
+│   │   ├── demo-desktop.png
+│   │   └── demo-mobile.png
 │   ├── LogoTT.gif
 │   ├── Nen_banner.jpg
 │   ├── Qcao01.gif
 │   └── Qcao02.gif
-├── docs/
-│   └── screenshots/
-│       ├── demo-desktop.png
-│       └── demo-mobile.png
+├── index.html
 └── README.md
 ```
-
 ## How to Run
 
 Install Node.js and npm, then run:
@@ -50,9 +48,9 @@ Open the localhost address printed in Terminal. You can also open `index.html` w
 
 ## Screenshots
 
-![Desktop Preview](docs/screenshots/demo-desktop.png)
+![Desktop Preview](images/screenshots/demo-desktop.png)
 
-![Mobile Preview](docs/screenshots/demo-mobile.png)
+![Mobile Preview](images/screenshots/demo-mobile.png)
 
 ## Author
 
