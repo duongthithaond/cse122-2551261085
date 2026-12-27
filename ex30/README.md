@@ -23,17 +23,16 @@ This exercise presents a static administration dashboard for a web course. A sid
 
 ```text
 ex30/
-├── index.html
 ├── css/
 │   └── style.css
-├── docs/
+├── images/
 │   └── screenshots/
 │       ├── demo-dark.png
 │       ├── demo-desktop.png
 │       └── demo-mobile.png
+├── index.html
 └── README.md
 ```
-
 ## How to Run
 
 Install Node.js and npm, then run these commands in Terminal:
@@ -47,11 +46,11 @@ Open the localhost URL printed by the command in your browser. Bootstrap is load
 
 ## Screenshots
 
-![Desktop Preview](docs/screenshots/demo-desktop.png)
+![Desktop Preview](images/screenshots/demo-desktop.png)
 
-![Mobile Preview](docs/screenshots/demo-mobile.png)
+![Mobile Preview](images/screenshots/demo-mobile.png)
 
-![Dark Preview](docs/screenshots/demo-dark.png)
+![Dark Preview](images/screenshots/demo-dark.png)
 
 ## Author
 
