@@ -23,21 +23,19 @@ This page presents a CSE.TLU Travel landing page with a navigation bar, an intro
 
 ```text
 ex25/
-├── index.html
 ├── css/
 │   └── style.css
 ├── images/
+│   ├── screenshots/
+│   │   ├── demo-dark.png
+│   │   ├── demo-desktop.png
+│   │   └── demo-mobile.png
 │   ├── 1-vinh-ha-long.jpg
 │   ├── 3-thac-ban-gioc.jpg
 │   └── 4-fansipan.jpg
-├── docs/
-│   └── screenshots/
-│       ├── demo-dark.png
-│       ├── demo-desktop.png
-│       └── demo-mobile.png
+├── index.html
 └── README.md
 ```
-
 ## How to Run
 
 Install Node.js and npm, then run:
@@ -51,11 +49,11 @@ Open the localhost address printed in Terminal. Bootstrap is loaded from jsDeliv
 
 ## Screenshots
 
-![Desktop Preview](docs/screenshots/demo-desktop.png)
+![Desktop Preview](images/screenshots/demo-desktop.png)
 
-![Mobile Preview](docs/screenshots/demo-mobile.png)
+![Mobile Preview](images/screenshots/demo-mobile.png)
 
-![Dark Preview](docs/screenshots/demo-dark.png)
+![Dark Preview](images/screenshots/demo-dark.png)
 
 ## Author
 
