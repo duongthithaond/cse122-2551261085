@@ -1,21 +1,27 @@
-# Exercise 23: Vietnamese Destination Hover Gallery
+# Exercise 23: Destination Image Gallery with Hover Effects
+
+## Exercise
+
+- Number: 23
+- Title: Destination Image Gallery with Hover Effects
 
 ## Introduction
 
-This page displays six Vietnamese destinations in an image gallery. Each photograph has a caption overlay, and hovering over a card enlarges its image. The gallery uses a three-column CSS Grid layout on wide screens.
+This exercise displays six Vietnamese destinations as image cards. Each figure pairs a photograph with a caption overlay.
 
 ## Technologies
 
-- HTML5 figure and caption elements
+- HTML5 figure and figcaption elements
 - CSS3
 - CSS Grid
 - CSS transitions and hover selectors
 
 ## Features
 
-- Six destination photographs with text captions
-- Image zoom transition on hover
-- Caption gradient overlay
+- Displays six local destination photographs with captions
+- Enlarges each image on hover
+- Uses a gradient behind each caption
+- Keeps a three-column grid; the CSS does not define a narrow-screen layout breakpoint
 
 ## Project Structure
 
@@ -36,13 +42,14 @@ ex23/
 ├── index.html
 └── README.md
 ```
+
 ## How to Run
 
-Install Node.js and npm, then run:
+Install Node.js and npm to use the command below. This folder currently has no `package.json` or `.gitignore`. Thư mục này hiện không có `package.json` hoặc `.gitignore`.
 
 ```bash
 cd ex23
-npx serve .
+npx.cmd serve .
 ```
 
 Open the localhost address printed in Terminal. You can also open `index.html` with Live Server in VS Code.
@@ -56,4 +63,5 @@ Open the localhost address printed in Terminal. You can also open `index.html` w
 ## Author
 
 - Name: Duong Thi Thao
+- Student ID: 2551261085
 - Course: CSE122
