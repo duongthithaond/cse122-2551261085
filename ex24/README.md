@@ -1,23 +1,26 @@
-# Exercise 24: CSE.TLU Travel Landing Page
+# Exercise 24: Three-Tier Course Pricing Page
+
+## Exercise
+
+- Number: 24
+- Title: Three-Tier Course Pricing Page
 
 ## Introduction
 
-This page presents a CSE.TLU Travel landing page with a navigation bar, a “Khám phá Việt Nam” hero section, three destination cards, and a footer. The cards reference local destination photographs, but the current ex24 folder does not contain an `images/` directory.
+This exercise presents three course pricing cards named Starter, Pro, and Team. The Pro card is visually emphasized, and the layout changes to a single column on narrow screens.
 
 ## Technologies
 
 - HTML5
-- CSS3
-- Bootstrap 6.0.0-alpha.2 CSS and JavaScript bundle from jsDelivr
-- Responsive Bootstrap layout utilities
+- CSS3 custom properties, Flexbox, CSS Grid, transitions, and responsive media queries
 
 ## Features
 
-- Navigation links for the home, destination, and contact sections
-- Hero section introducing the travel page
-- Three destination cards for Hạ Long Bay, Bản Giốc Waterfall, and Fansipan
-- The image elements reference `images/1-vinh-ha-long.jpg`, `images/3-thac-ban-gioc.jpg`, and `images/4-fansipan.jpg`; those files are not present in ex24
-- Footer with course branding
+- Compares the listed prices and features for three plans
+- Highlights the Pro plan
+- Applies hover styling to the action links
+- Stacks the plan cards on narrow screens
+- The action links point to #register, but this page contains no element with that ID
 
 ## Project Structure
 
@@ -32,16 +35,17 @@ ex24/
 ├── index.html
 └── README.md
 ```
+
 ## How to Run
 
-Install Node.js and npm, then run:
+Install Node.js and npm to use the command below. This folder currently has no `package.json` or `.gitignore`. Thư mục này hiện không có `package.json` hoặc `.gitignore`.
 
 ```bash
 cd ex24
-npx serve .
+npx.cmd serve .
 ```
 
-Open the localhost address printed in Terminal. Bootstrap is loaded from jsDelivr, so an internet connection is needed for its styles and JavaScript bundle. You can also open `index.html` with Live Server in VS Code.
+Open the localhost address printed in Terminal. You can also open `index.html` with Live Server in VS Code.
 
 ## Screenshots
 
@@ -52,4 +56,5 @@ Open the localhost address printed in Terminal. Bootstrap is loaded from jsDeliv
 ## Author
 
 - Name: Duong Thi Thao
+- Student ID: 2551261085
 - Course: CSE122
