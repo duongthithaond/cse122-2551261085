@@ -1,22 +1,26 @@
-# Exercise 21: Web Programming Exercise Layout
+# Exercise 21: Web Programming Topic Page
+
+## Exercise
+
+- Number: 21
+- Title: Web Programming Topic Page
 
 ## Introduction
 
-This page introduces basic Web Programming topics with a banner, a vertical topic menu, an HTML exercise section, and an advertisement column. Its CSS Grid layout rearranges the banner, menu, content, and advertisements into a single column on narrow screens.
+This exercise lays out a Web Programming page with a banner, topic menu, introductory HTML exercise content, and advertisement images.
 
 ## Technologies
 
 - HTML5
-- CSS3
-- CSS Grid
-- Responsive CSS media query
+- CSS3, CSS Grid, Flexbox, and a responsive media query
 
 ## Features
 
-- Banner with a logo and page heading
-- Vertical menu listing HTML, JavaScript, and CSS topics
-- Basic HTML exercise list and sample welcome content
-- Advertisement images in a sidebar on desktop and below the content on mobile
+- Displays a banner using local logo and background images
+- Lists four topic links in a vertical menu
+- Shows an HTML exercise list and sample welcome text
+- Places two local advertisement images in a sidebar on wide screens and below the content on narrow screens
+- Only the HTML menu link has a matching section target in the current page
 
 ## Project Structure
 
@@ -35,13 +39,14 @@ ex21/
 ├── index.html
 └── README.md
 ```
+
 ## How to Run
 
-Install Node.js and npm, then run:
+Install Node.js and npm to use the command below. This folder currently has no `package.json` or `.gitignore`. Thư mục này hiện không có `package.json` hoặc `.gitignore`.
 
 ```bash
 cd ex21
-npx serve .
+npx.cmd serve .
 ```
 
 Open the localhost address printed in Terminal. You can also open `index.html` with Live Server in VS Code.
@@ -55,4 +60,5 @@ Open the localhost address printed in Terminal. You can also open `index.html` w
 ## Author
 
 - Name: Duong Thi Thao
+- Student ID: 2551261085
 - Course: CSE122
