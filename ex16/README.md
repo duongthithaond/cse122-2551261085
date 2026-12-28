@@ -1,4 +1,4 @@
-# Exercise 16: To-Do List
+# Exercise 16: Interactive To-Do List
 
 ## Exercise
 
@@ -7,7 +7,7 @@
 
 ## Introduction
 
-This exercise displays a small task list with three initial items. JavaScript lets a user add a task, toggle its completion state, remove it, and see the count of unfinished tasks.
+This exercise presents a small task list with three initial items. JavaScript lets the user add tasks, change completion state, remove tasks, and see the remaining task count.
 
 ## Technologies
 
@@ -17,11 +17,11 @@ This exercise displays a small task list with three initial items. JavaScript le
 
 ## Features
 
-- Starts with three sample tasks, including one marked complete
+- Starts with three sample tasks, including one completed task
 - Adds a non-empty task from the input form
 - Toggles completion by clicking a task row
-- Removes a task with its delete button
-- Updates the number of unfinished tasks after each change
+- Removes a task with its delete control
+- Updates the count of unfinished tasks after changes
 - Stacks the task input and button on narrow screens
 
 ## Project Structure
@@ -34,19 +34,19 @@ ex16/
 │   └── screenshots/
 │       ├── demo-desktop.png
 │       └── demo-mobile.png
-├── index.html
 ├── js/
 │   └── script.js
+├── index.html
 └── README.md
 ```
 
 ## How to Run
 
-This folder currently has no `package.json` or `.gitignore`. Install Node.js and npm, then run these commands in Terminal:
+Install Node.js and npm to use the command below. This folder currently has no `package.json` or `.gitignore`. Thư mục này hiện không có `package.json` hoặc `.gitignore`.
 
 ```bash
 cd ex16
-npx serve .
+npx.cmd serve .
 ```
 
 Open the localhost address printed in Terminal. You can also open `index.html` with Live Server in VS Code.
