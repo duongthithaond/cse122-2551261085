@@ -1,22 +1,27 @@
-# Exercise 22: Light and Dark Theme Switch
+# Exercise 22: Interactive Light and Dark Theme Switch
+
+## Exercise
+
+- Number: 22
+- Title: Interactive Light and Dark Theme Switch
 
 ## Introduction
 
-This page demonstrates a light/dark theme switch. Clicking the switch toggles the `toi` class on the page body, updates the switch's accessible state, and changes the status text. CSS custom properties and transitions provide the theme colors and visual change.
+This exercise demonstrates a switch that changes the page between light and dark themes. JavaScript toggles a class on the body, and CSS custom properties update the page colors.
 
 ## Technologies
 
 - HTML5
 - CSS3 custom properties and transitions
-- JavaScript
-- Accessible switch state with `aria-checked`
+- Vanilla JavaScript
+- ARIA switch state with aria-checked
 
 ## Features
 
-- Clickable light/dark theme switch
-- Theme colors controlled by CSS custom properties
-- Status text updates when the selected theme changes
-- Responsive page width
+- Toggles the page between light and dark themes
+- Updates the switch's aria-checked value after a click
+- Updates a live status message for the selected theme
+- Transitions the page, card, border, and text colors
 
 ## Project Structure
 
@@ -34,13 +39,14 @@ ex22/
 ├── index.html
 └── README.md
 ```
+
 ## How to Run
 
-Install Node.js and npm, then run:
+Install Node.js and npm to use the command below. This folder currently has no `package.json` or `.gitignore`. Thư mục này hiện không có `package.json` hoặc `.gitignore`.
 
 ```bash
 cd ex22
-npx serve .
+npx.cmd serve .
 ```
 
 Open the localhost address printed in Terminal. You can also open `index.html` with Live Server in VS Code.
@@ -51,9 +57,10 @@ Open the localhost address printed in Terminal. You can also open `index.html` w
 
 ![Mobile Preview](images/screenshots/demo-mobile.png)
 
-![Dark Preview](images/screenshots/demo-dark.png)
+![Dark Theme Preview](images/screenshots/demo-dark.png)
 
 ## Author
 
 - Name: Duong Thi Thao
+- Student ID: 2551261085
 - Course: CSE122
