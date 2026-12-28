@@ -1,70 +1,66 @@
-const kyQuanList = [
-  {
-    stt: 1,
-    ten: "Vịnh Hạ Long",
-    moTa: "Gần 2.000 đảo đá vôi, Di sản thiên nhiên thế giới, thuộc Quảng Ninh.",
-    anh: "images/1-vinh-ha-long.jpg"
-  },
-  {
-    stt: 2,
-    ten: "Hang Sơn Đoòng",
-    moTa: "Hang động tự nhiên lớn nhất thế giới, thuộc Quảng Bình.",
-    anh: "images/2-son-doong.jpg"
-  },
-  {
-    stt: 3,
-    ten: "Thác Bản Giốc",
-    moTa: "Thác nước đẹp nhất Việt Nam, nằm ở Cao Bằng.",
-    anh: "images/3-thac-ban-gioc.jpg"
-  },
-  {
-    stt: 4,
-    ten: "Fansipan",
-    moTa: "\"Mái nhà Đông Dương\", cao 3.147 m, thuộc Lào Cai.",
-    anh: "images/4-fansipan.jpg"
-  },
-  {
-    stt: 5,
-    ten: "Đồng bằng sông Cửu Long",
-    moTa: "Vựa lúa, miệt vườn sông nước trù phú miền Nam.",
-    anh: "images/5-mekong.jpg"
-  },
-  {
-    stt: 6,
-    ten: "Động Phong Nha",
-    moTa: "Hệ thống hang động kỳ vĩ, Di sản thiên nhiên thế giới.",
-    anh: "images/6-phong-nha.jpg"
-  }
+const wonders = [
+    {
+        title: 'Vịnh Hạ Long',
+        description: 'Gần 2.000 đảo đá vôi, Di sản thiên nhiên thế giới, thuộc Quảng Ninh.',
+        image: 'images/1-vinh-ha-long.jpg'
+    },
+    {
+        title: 'Hang Sơn Đoòng',
+        description: 'Hang động tự nhiên lớn nhất thế giới, thuộc Quảng Bình.',
+        image: 'images/2-son-doong.jpg'
+    },
+    {
+        title: 'Thác Bản Giốc',
+        description: 'Thác nước đẹp nhất Việt Nam, nằm ở Cao Bằng.',
+        image: 'images/3-thac-ban-gioc.jpg'
+    },
+    {
+        title: 'Fansipan',
+        description: '“Mái nhà Đông Dương”, cao 3.147 m, thuộc Lào Cai.',
+        image: 'images/4-fansipan.jpg'
+    },
+    {
+        title: 'Đồng bằng sông Cửu Long',
+        description: 'Vựa lúa, miệt vườn sông nước trù phú miền Nam.',
+        image: 'images/5-mekong.jpg'
+    },
+    {
+        title: 'Động Phong Nha',
+        description: 'Hệ thống hang động kỳ vĩ, Di sản thiên nhiên thế giới.',
+        image: 'images/6-phong-nha.jpg'
+    }
 ];
 
-const container = document.getElementById("danh-sach-ky-quan");
+const gridEl = document.querySelector('#wonders-grid');
 
-if (container) {
-  const fragment = document.createDocumentFragment();
+function createWonderCard(item, index) {
+    const article = document.createElement('article');
+    article.className = 'wonder-card';
 
-  kyQuanList.forEach((item) => {
-    const article = document.createElement("article");
-    article.className = "the";
+    const img = document.createElement('img');
+    img.src = item.image;
+    img.alt = item.title;
+    img.width = 320;
+    img.height = 150;
+    img.loading = 'lazy';
 
-    const img = document.createElement("img");
-    img.src = item.anh;
-    img.alt = item.ten;
+    const body = document.createElement('div');
+    body.className = 'wonder-body';
 
-    const body = document.createElement("div");
-    body.className = "the-noi-dung";
+    const heading = document.createElement('h2');
+    heading.textContent = `${index + 1}. ${item.title}`;
 
-    const title = document.createElement("h2");
-    title.textContent = `${item.stt}. ${item.ten}`;
+    const desc = document.createElement('p');
+    desc.textContent = item.description;
 
-    const desc = document.createElement("p");
-    desc.textContent = item.moTa;
+    body.append(heading, desc);
+    article.append(img, body);
 
-    body.appendChild(title);
-    body.appendChild(desc);
-    article.appendChild(img);
-    article.appendChild(body);
-    fragment.appendChild(article);
-  });
-
-  container.appendChild(fragment);
+    return article;
 }
+
+const fragment = document.createDocumentFragment();
+wonders.forEach((wonder, index) => {
+    fragment.appendChild(createWonderCard(wonder, index));
+});
+gridEl.appendChild(fragment);
