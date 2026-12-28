@@ -1,13 +1,13 @@
-# Exercise 15: Pocket Calculator
+# Exercise 15: Interactive Pocket Calculator
 
 ## Exercise
 
 - Number: 15
-- Title: Simple Pocket Calculator
+- Title: Interactive Pocket Calculator
 
 ## Introduction
 
-This exercise implements a compact calculator with a display and a button grid. JavaScript parses arithmetic expressions entered through the buttons or keyboard and shows the result or an error state.
+This exercise implements a compact calculator with a display and button grid. The controls and keyboard input build arithmetic expressions that JavaScript evaluates.
 
 ## Technologies
 
@@ -17,12 +17,12 @@ This exercise implements a compact calculator with a display and a button grid. 
 
 ## Features
 
-- Adds, subtracts, multiplies, and divides numbers
+- Supports addition, subtraction, multiplication, and division
 - Supports decimal numbers, parentheses, percentages, and sign toggling
 - Provides clear and backspace controls
-- Supports number and operator keys, Enter or `=` to calculate, Backspace to delete, and Escape or `C` to clear
+- Supports number and operator keys, Enter or = to calculate, Backspace to delete, and Escape or C to clear
 - Displays an error for invalid expressions and division by zero
-- Adapts calculator sizing for narrow screens
+- Adjusts calculator sizing for narrow screens
 
 ## Project Structure
 
@@ -34,19 +34,19 @@ ex15/
 │   └── screenshots/
 │       ├── demo-desktop.png
 │       └── demo-mobile.png
-├── index.html
 ├── js/
 │   └── script.js
+├── index.html
 └── README.md
 ```
 
 ## How to Run
 
-This folder currently has no `package.json` or `.gitignore`. Install Node.js and npm, then run these commands in Terminal:
+Install Node.js and npm to use the command below. This folder currently has no `package.json` or `.gitignore`. Thư mục này hiện không có `package.json` hoặc `.gitignore`.
 
 ```bash
 cd ex15
-npx serve .
+npx.cmd serve .
 ```
 
 Open the localhost address printed in Terminal. You can also open `index.html` with Live Server in VS Code.
