@@ -1,50 +1,78 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hệ thống bài tập Lập trình Web</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phòng thí nghiệm hiệu ứng ảnh — CSS3 &amp; SVG Filter</title>
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-    <div class="khung-4-vung">
-        <header class="banner">
-            <img src="images/LogoTT.gif" alt="Logo">
-            <h1>Hệ thống bài tập Lập trình Web</h1>
-        </header>
+  <!-- Bộ lọc SVG cho hiệu ứng Wave -->
+  <svg class="svg-filters" aria-hidden="true" width="0" height="0">
+    <defs>
+      <filter id="song" x="-10%" y="-10%" width="120%" height="120%">
+        <feTurbulence
+          type="turbulence"
+          baseFrequency="0.015 0.04"
+          numOctaves="2"
+          seed="7"
+          result="noise"
+        />
+        <feDisplacementMap
+          in="SourceGraphic"
+          in2="noise"
+          scale="14"
+          xChannelSelector="R"
+          yChannelSelector="G"
+        />
+      </filter>
+    </defs>
+  </svg>
 
-        <nav class="menu-doc" aria-label="Chuyên mục bài học">
-            <a href="#html">Ngôn ngữ HTML</a>
-            <a href="#javascript">Ngôn ngữ JavaScript</a>
-            <a href="#doi-tuong">Các đối tượng trong JavaScript</a>
-            <a href="#css">CSS và bố cục hiện đại</a>
-        </nav>
+  <main class="lab-wrapper">
+    <section class="khung-anh" data-effect="gray">
+      <div class="media-box">
+        <img src="images/hoahong.gif" alt="Hoa hồng" />
+      </div>
+      <p class="chu-nghe-thuat">Special For You</p>
+    </section>
 
-        <main>
-            <section id="html">
-                <h2>Bài tập HTML cơ bản</h2>
+    <nav class="thanh-nut" aria-label="Bảng điều khiển 13 hiệu ứng ảnh">
+      <button type="button" class="nut-hieu-ung is-active" data-effect="gray" aria-pressed="true">Gray</button>
+      <button type="button" class="nut-hieu-ung" data-effect="xray" aria-pressed="false">Xray</button>
+      <button type="button" class="nut-hieu-ung" data-effect="invert" aria-pressed="false">Invert</button>
+      <button type="button" class="nut-hieu-ung" data-effect="fliph" aria-pressed="false">FlipH</button>
+      <button type="button" class="nut-hieu-ung" data-effect="flipv" aria-pressed="false">FlipV</button>
+      <button type="button" class="nut-hieu-ung" data-effect="glow" aria-pressed="false">Glow</button>
+      <button type="button" class="nut-hieu-ung" data-effect="shadow" aria-pressed="false">Shadow</button>
+      <button type="button" class="nut-hieu-ung" data-effect="bold-shadow" aria-pressed="false">Bold Shadow</button>
+      <button type="button" class="nut-hieu-ung" data-effect="drop-shadow" aria-pressed="false">DropShadow</button>
+      <button type="button" class="nut-hieu-ung" data-effect="blur" aria-pressed="false">Blur</button>
+      <button type="button" class="nut-hieu-ung" data-effect="wave" aria-pressed="false">Wave</button>
+      <button type="button" class="nut-hieu-ung" data-effect="mask" aria-pressed="false">Mask</button>
+      <button type="button" class="nut-hieu-ung" data-effect="alpha" aria-pressed="false">Alpha</button>
+    </nav>
+  </main>
 
-                <ul class="hop-vang">
-                    <li>Đảo chuỗi</li>
-                    <li>Phân tích chuỗi</li>
-                    <li>Tìm và thay thế</li>
-                </ul>
+  <script>
+    (() => {
+      const khungAnh = document.querySelector(".khung-anh");
+      const buttons = document.querySelectorAll(".nut-hieu-ung");
+      if (!khungAnh || !buttons.length) return;
 
-                <div class="khung-nd">
-                    <p>Thiết kế trang web có nội dung như sau:</p>
+      buttons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const effect = btn.dataset.effect;
+          khungAnh.dataset.effect = effect;
 
-                    <div class="loi-chao">
-                        <p>Trung Tâm Tin học – ĐH-KHTN</p>
-                        <p>Chào mừng các bạn đến với ngôn ngữ HTML</p>
-                    </div>
-                </div>
-            </section>
-        </main>
-
-        <aside class="quang-cao" aria-label="Quảng cáo">
-            <img src="images/Qcao01.gif" alt="Quảng cáo 1">
-            <img src="images/Qcao02.gif" alt="Quảng cáo 2">
-        </aside>
-    </div>
+          buttons.forEach((b) => {
+            const active = b === btn;
+            b.classList.toggle("is-active", active);
+            b.setAttribute("aria-pressed", String(active));
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
