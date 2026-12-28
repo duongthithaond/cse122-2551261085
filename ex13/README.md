@@ -1,4 +1,4 @@
-# Exercise 13: Digital Clock
+# Exercise 13: Real-Time Digital Clock
 
 ## Exercise
 
@@ -7,23 +7,22 @@
 
 ## Introduction
 
-This exercise presents the current local time as an image-based digital clock. JavaScript updates the hour, minute, second, accessible time label, and time-of-day greeting every second.
+This exercise displays the browser's local time as a digital clock made from local GIF digit images. JavaScript updates the clock and its greeting while the page is open.
 
 ## Technologies
 
 - HTML5
 - CSS3, Flexbox, and a responsive media query
-- Vanilla JavaScript and the browser `Date` API
-- GIF images for clock digits and separators
+- Vanilla JavaScript and the browser Date API
+- Local GIF images for digits and separators
 
 ## Features
 
-- Displays a 24-hour clock with hours, minutes, and seconds
-- Uses local GIF files for each digit and colon
-- Refreshes the displayed time once per second
-- Shows a morning, afternoon, or evening greeting
+- Displays hours, minutes, and seconds in 24-hour format
+- Replaces digit images to update the clock every second
+- Shows a greeting for the current time of day
 - Updates the clock's accessible label with the current time
-- Adjusts digit sizing for narrow screens
+- Reduces digit size on narrow screens
 
 ## Project Structure
 
@@ -46,19 +45,19 @@ ex13/
 │   ├── 08.gif
 │   ├── 09.gif
 │   └── haicham.gif
-├── index.html
 ├── js/
 │   └── script.js
+├── index.html
 └── README.md
 ```
 
 ## How to Run
 
-This folder currently has no `package.json` or `.gitignore`. Install Node.js and npm, then run these commands in Terminal:
+Install Node.js and npm to use the command below. This folder currently has no `package.json` or `.gitignore`. Thư mục này hiện không có `package.json` hoặc `.gitignore`.
 
 ```bash
 cd ex13
-npx serve .
+npx.cmd serve .
 ```
 
 Open the localhost address printed in Terminal. You can also open `index.html` with Live Server in VS Code.
