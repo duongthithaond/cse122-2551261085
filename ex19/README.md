@@ -1,21 +1,25 @@
-# Exercise 19: Mũi Né Destination Article
+# Exercise 19: Mũi Né Travel Article
+
+## Exercise
+
+- Number: 19
+- Title: Mũi Né Travel Article
 
 ## Introduction
 
-This page introduces Mũi Né and Phan Thiết through a short Vietnamese travel article. It pairs the text with a photograph and highlights selected place names. The layout places the image beside the article on wide screens and stacks them on narrow screens.
+This exercise presents a short travel article about Mũi Né and Phan Thiết. It combines Vietnamese text, a local photograph, and highlighted place names.
 
 ## Technologies
 
 - HTML5
-- CSS3
-- CSS Grid
-- Responsive CSS media query
+- CSS3 custom properties
+- CSS Grid and a responsive media query
 
 ## Features
 
-- Mũi Né and Phan Thiết article content
-- Local Mũi Né photograph
-- Responsive image-and-article layout
+- Shows the Mũi Né article beside a local photograph on wide screens
+- Highlights selected place names in the article
+- Stacks the photograph and article text on narrow screens
 
 ## Project Structure
 
@@ -31,13 +35,14 @@ ex19/
 ├── index.html
 └── README.md
 ```
+
 ## How to Run
 
-Install Node.js and npm, then run:
+Install Node.js and npm to use the command below. This folder currently has no `package.json` or `.gitignore`. Thư mục này hiện không có `package.json` hoặc `.gitignore`.
 
 ```bash
 cd ex19
-npx serve .
+npx.cmd serve .
 ```
 
 Open the localhost address printed in Terminal. You can also open `index.html` with Live Server in VS Code.
@@ -51,4 +56,5 @@ Open the localhost address printed in Terminal. You can also open `index.html` w
 ## Author
 
 - Name: Duong Thi Thao
+- Student ID: 2551261085
 - Course: CSE122
