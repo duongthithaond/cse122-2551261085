@@ -1,4 +1,4 @@
-# Exercise 17: Account Registration Form
+# Exercise 17: Client-Side Account Form Validation
 
 ## Exercise
 
@@ -7,7 +7,7 @@
 
 ## Introduction
 
-This exercise provides a registration form for a name, email address, password, and password confirmation. JavaScript validates the fields as they are edited and displays a success message when all checks pass.
+This exercise provides a registration form for a name, email address, password, and password confirmation. JavaScript validates the fields and displays an in-page result.
 
 ## Technologies
 
@@ -18,11 +18,11 @@ This exercise provides a registration form for a name, email address, password, 
 ## Features
 
 - Checks that the name has at least two characters
-- Checks that the email matches the form's email pattern
+- Checks the email against the form's email pattern
 - Requires a password of at least six characters
 - Checks that the confirmation matches the password
 - Shows field-level valid or error feedback while typing and on submission
-- Displays an in-page success message for valid form data
+- Displays a success message when submitted values pass validation
 
 ## Project Structure
 
@@ -34,19 +34,19 @@ ex17/
 │   └── screenshots/
 │       ├── demo-desktop.png
 │       └── demo-mobile.png
-├── index.html
 ├── js/
 │   └── script.js
+├── index.html
 └── README.md
 ```
 
 ## How to Run
 
-This folder currently has no `package.json` or `.gitignore`. Install Node.js and npm, then run these commands in Terminal:
+Install Node.js and npm to use the command below. This folder currently has no `package.json` or `.gitignore`. Thư mục này hiện không có `package.json` hoặc `.gitignore`.
 
 ```bash
 cd ex17
-npx serve .
+npx.cmd serve .
 ```
 
 Open the localhost address printed in Terminal. You can also open `index.html` with Live Server in VS Code.
